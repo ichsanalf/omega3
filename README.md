@@ -7,11 +7,6 @@ Dokumentasi urutan pengerjaan dan struktur folder pada repositori.
 https://github.com/ichsanalf/omega3
 ```
 
-## Path Folder Lokal
-```text
-C:\Users\ichsan\Downloads\kodingan
-```
-
 ## Struktur Repositori
 ```text
 omega3/
